@@ -1,5 +1,5 @@
 <div align="center">
-  <img alt="AnyPath" src="profile/anypath.svg" width="76">
+  <img alt="AnyPath" src="./anypath.svg" width="76">
   <h1>AnyPath</h1>
   <p>Local tools for your desktop and a self-hosted workspace for your devices.</p>
   <p>离线用工具，按需连接自己的服务器。</p>
