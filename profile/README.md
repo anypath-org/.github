@@ -1,25 +1,22 @@
 <div align="center">
   <img alt="AnyPath" src="./anypath.svg" width="76">
   <h1>AnyPath</h1>
-  <p>Local tools for your desktop and a self-hosted workspace for your devices.</p>
-  <p>离线用工具，按需连接自己的服务器。</p>
+  <p>把自己的电脑、手机和服务器连在一起，需要什么功能就装什么插件。</p>
+  <p>Link your computers, phones and servers, and add the features you need as plugins.</p>
 
-[官网 Website](https://anypath.org/) · [下载 Windows 版](https://anypath.org/download) · [文档 Docs](https://docs.anypath.org/) · [插件市场 Plugins](https://plugins.anypath.org/)
+[官网 Website](https://anypath.org/) · [下载 Download](https://anypath.org/#downloads) · [文档 Docs](https://docs.anypath.org/) · [插件市场 Plugins](https://plugins.anypath.org/)
 </div>
 
-## Start here · 从这里开始
+同一账号的设备组成加密的私有网络，优先直连。文件、网盘、终端、截图、邮箱等功能都是单独签名的插件。可以用官方账号，也可以自己部署服务端。
 
-Open a local notebook without an account. Connect your own server to send downloads from your phone or see your latest reports in one place.
+Devices on the same account form an encrypted private network. Files, cloud drives, a terminal, screenshots, mail and more are separately signed plugins. Use an official account or host the server yourself.
 
-第一次使用，可以在「插件中心」安装随手记。需要在手机上查看电脑下载进度时，再连接自己的空间。
-
-| Repository | 用途 |
+| 仓库 Repository | 内容 Contents |
 | --- | --- |
-| [anypath](https://github.com/anypath-org/anypath) | Desktop, Web & server · 客户端与服务端 |
-| [docs](https://github.com/anypath-org/docs) | Guides · 使用和部署文档 |
-| [plugin-template](https://github.com/anypath-org/plugin-template) | SDK starter · 第一个签名插件 |
-| [plugins](https://github.com/anypath-org/plugins) | Built-in catalog · 官方插件清单 |
-| [registry](https://github.com/anypath-org/registry) | Signed packages · 签名包与市场索引 |
-| [website](https://github.com/anypath-org/website) | Site templates · 官网与市场页面 |
+| [anypath](https://github.com/anypath-org/anypath) | 客户端、设备程序与服务端 · Clients, device program and server |
+| [plugins](https://github.com/anypath-org/plugins) | 官方插件源码 · Source of the official plugins |
+| [plugin-template](https://github.com/anypath-org/plugin-template) | 插件模板与签名工具 · Plugin starter and signing tools |
+| [registry](https://github.com/anypath-org/registry) | 签名包与市场目录 · Signed packages and marketplace index |
+| [docs](https://github.com/anypath-org/docs) | 使用文档 · User guide |
 
-[参与贡献 · Contributing](https://github.com/anypath-org/.github/blob/main/CONTRIBUTING.md)
+[参与贡献 Contributing](https://github.com/anypath-org/.github/blob/main/CONTRIBUTING.md) · [报告安全问题 Security](https://github.com/anypath-org/anypath/security/policy)
